@@ -1,0 +1,8 @@
+# Keep the server's working, CUDA-compatible torch / torchvision installation.
+# torch-radon is built separately from the bundled sources and original patch.
+numpy<2
+scipy
+pandas
+matplotlib
+opencv-python-headless<4.12
+tqdm
